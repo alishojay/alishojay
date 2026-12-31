@@ -2,7 +2,7 @@
 
 **Founder and developer of [RAVENA](https://ravena.trade) · Canada**
 
-I build software for exploring market data. My background is in aerospace manufacturing, and my interests span CNC programming, CAD/CAM and industrial automation.
+I have 15 years of trading experience, including 8 years in cryptocurrency markets. I build software for exploring market data, combining hands-on trading experience with software development. My background is in aerospace manufacturing, and my interests span CNC programming, CAD/CAM and industrial automation.
 
 ## RAVENA
 
